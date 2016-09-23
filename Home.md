@@ -1,0 +1,47 @@
+# Herramientas a usar
+
+* Frontend
+    * AngularJS
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * Jasmine/PhantomJS/karma
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * Require
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * Browserify
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+* Backend
+    * MariaDB/MySQL
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * NodeJS
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * Sequelize
+        * Instalación
+        * Requisitos
+        * Link
+            * Web
+            * Documentación
+    * (Añadir lo que se usará para JSP)
