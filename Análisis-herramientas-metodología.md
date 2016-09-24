@@ -1,54 +1,14 @@
 # Herramientas a usar
 
 * Frontend
+    * Bower
     * AngularJS
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
     * Jasmine/PhantomJS/karma
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
     * Require
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
-    * Browserify
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
 * Backend
-    * MariaDB/MySQL
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
     * NodeJS
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
     * Sequelize
-        * Instalación
-        * Requisitos
-        * Link
-            * Web
-            * Documentación
     * Handlebars
-        * Instalación http://handlebarsjs.com/installation.html
-        * Link
-            * Web http://handlebarsjs.com/
-            * Documentación: Esta documentación la podemos encontrar en la web, no es un funcionamiento muy            complicado, por lo que su uso es teoricamente sencillo
 
 # Metdologías
 
