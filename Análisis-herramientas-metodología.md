@@ -44,7 +44,11 @@
         * Link
             * Web
             * Documentación
-    * (Añadir lo que se usará para JSP)
+    * Handlebars
+        * Instalación http://handlebarsjs.com/installation.html
+        * Link
+            * Web http://handlebarsjs.com/
+            * Documentación: Esta documentación la podemos encontrar en la web, no es un funcionamiento muy            complicado, por lo que su uso es teoricamente sencillo
 
 # Metdologías
 
